@@ -8,9 +8,9 @@ TizenBrew is a modular system, meaning you can install new modded websites and a
 
 To install TizenBrew, you need to have a Samsung TV (Tizen) device that has at least Tizen 3.0 (2017 or newer). There are four ways to install TizenBrew.
 
-### PREFERRED: Using TizenBrew Installer
+### PREFERRED: Using Tizen App Manager
 
-This is the easiest method and works on every Samsung TV released since 2017.
+[Tizen App Manager](https://github.com/KrX3D/TizenAppManager) (formerly TizenBrew Installer) is the easiest method and works on every Samsung TV released since 2017. It installs apps from GitHub releases; TizenBrew is not built in, you add its repository yourself.
 
 #### 1. Set the Host PC IP Address to your PCs IP
 1. Open **Apps** or **App Settings** on your Samsung TV.
@@ -23,18 +23,19 @@ This is the easiest method and works on every Samsung TV released since 2017.
 
 For more details, see [Step 1 here under “Connecting the TV and SDK”](https://developer.samsung.com/smarttv/develop/getting-started/using-sdk/tv-device.html#Connecting-the-TV-and-SDK).
 
-#### 2. Download and run TizenBrew Installer Desktop on your PC
-1. Download the [latest executable file for your OS](https://github.com/reisxd/TizenBrewInstaller/releases/latest) from the TizenBrewInstaller repository.
-2. Run the executable
+#### 2. Download and run Tizen App Manager Desktop on your PC
+1. Download the [latest executable file for your OS](https://github.com/KrX3D/TizenAppManager/releases/latest) from the Tizen App Manager repository.
+2. Run the executable and connect to your TV.
 
-If you're on macOS or Linux, you may need to run the file from the terminal and may need to run `chmod +x tizenbrew-installer-os-arch`
+If you're on macOS or Linux, you may need to run the file from the terminal and may need to run `chmod +x` on it first.
 
 #### 3. Install TizenBrew
-1. Click **Install TizenBrew** to install TizenBrew.
+1. Add the TizenBrew repository `KrX3D/TizenBrew` (format `user/repo`) as a saved repo.
+2. Pick the release and install it.
 
 > **Note:** If you're on **Tizen 7 or above**, you’ll be prompted to sign in to your Samsung account. Follow the on-screen instructions to create a Samsung certificate.
 
-> Did you know that you can install other apps (such as Jellyfin, Moonlight, etc.) from TizenBrew Installer? All you need is either the GitHub repository (in the format of `user/repo` or WGT/TPK file (TV version of TizenBrew Installer only, you can install it from TizenBrew Installer Desktop.)
+> Tizen App Manager installs other apps the same way (such as Jellyfin, Moonlight, etc.): add their GitHub repository in the format `user/repo`, or install a WGT/TPK file. See the [Tizen App Manager README](https://github.com/KrX3D/TizenAppManager#readme) for all options.
 
 ## Other Installation Methods
 
